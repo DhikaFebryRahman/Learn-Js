@@ -5,8 +5,24 @@ const mahasiswa = [
   { nama: "Dika", nilaiTugas: 100, nilaiUjian: 95, absen: 1 },
 ];
 const prosesNilai = () => {
-    const filteredMahasiswa = mahasiswa.filter((absen) => absen < 4);
-    console.log (filteredMahasiswa)
-}
+  const siswaRajin = mahasiswa.filter(({ absen }) => absen < 4);
+  const hasilUjian = siswaRajin.map(({ nama, nilaiTugas, nilaiUjian }) => {
+    const totalNilai = nilaiTugas * 0.4 + nilaiUjian * 0.6;
+
+    return {
+      nama,
+      nilaiAkhir: totalNilai,
+      grade : totalNilai>= 85 ? "A" : totalNilai >= 70 ? "B" : "C",
+    };
+  });
+  const nilaiTertinggi = hasilUjian.reduce(
+    (max, {nilaiAkhir}) => {
+        return nilaiAkhir > max ? nilaiAkhir: max;
+    },0
+  );
+  console.log(hasilUjian);
+  console.log(`Nilai Tertinggi : ${nilaiTertinggi}`);
+
+};
 
 prosesNilai();
