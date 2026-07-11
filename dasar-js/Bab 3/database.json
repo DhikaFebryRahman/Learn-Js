@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "username": "dika_backend",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "username": "siti_frontend",
+    "role": "admin"
+  },
+  {
+    "id": 3,
+    "username": "budi_devops",
+    "role": "user"
+  }
+]

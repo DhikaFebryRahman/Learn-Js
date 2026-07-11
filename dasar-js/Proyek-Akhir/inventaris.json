@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "namaBarang": "Laptop Asus",
+    "harga": 10000000,
+    "stok": 5
+  },
+  {
+    "id": 2,
+    "namaBarang": "Mouse Logitech",
+    "harga": 200000,
+    "stok": 10
+  }
+]
